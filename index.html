@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- saved from url=(0311)https://c7hanyfzvs54qbz5.canvacode.com/codelet/eyJhbGciOiJIUzI1NiJ9.eyJjIjoiYzdoYW55Znp2czU0cWJ6NSIsImV4cCI6MTc3ODU0NjMwNywiZGVwIjoiQVNTSVNUQU5UX1RIUkVBRF9DT0RFTEVUI2QxZTZkNjM2LTc4OGItNGFhMi05ODBiLTBkZTcxN2U2ZWIzOCJ9.HhNJUAieHeK7CyZhkkkhAhk-XkTDxnRzoHe3WpgXKag/index.html?pin_id=648a2fa7a516df42dfe3913204d82010 -->
+<html lang="pt-BR" class="h-full"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzaria do Rapha</title>
+  <script src="./3.4.17"></script>
+  <script src="./lucide.min.js.baixados"></script>
+  <script src="./element_sdk.js.baixados"></script>
+  <link href="./css2" rel="stylesheet">
+  <style>
+    .hero-pattern {
+      background-image: radial-gradient(circle at 20% 50%, rgba(139,47,31,0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(139,47,31,0.05) 0%, transparent 40%);
+    }
+    .pizza-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .pizza-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(139,47,31,0.15);
+    }
+    .btn-pulse:hover {
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.4); }
+      50% { box-shadow: 0 0 0 12px rgba(37,211,102,0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-in {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+    .animate-delay-1 { animation-delay: 0.1s; opacity: 0; }
+    .animate-delay-2 { animation-delay: 0.2s; opacity: 0; }
+    .animate-delay-3 { animation-delay: 0.3s; opacity: 0; }
+    .animate-delay-4 { animation-delay: 0.4s; opacity: 0; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="./data_sdk.js.baixados" type="text/javascript"></script>
+ <style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mt-10{margin-top:2.5rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.h-10{height:2.5rem}.h-24{height:6rem}.h-52{height:13rem}.h-64{height:16rem}.h-full{height:100%}.w-10{width:2.5rem}.w-24{width:6rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.border-0{border-width:0px}.bg-black\/30{background-color:rgb(0 0 0 / 0.3)}.object-cover{object-fit:cover}.p-8{padding:2rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-8{padding-left:2rem;padding-right:2rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-12{padding-bottom:3rem}.pb-16{padding-bottom:4rem}.pt-10{padding-top:2.5rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-6xl{font-size:3.75rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-light{font-weight:300}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 768px){.md\:h-80{height:20rem}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:p-10{padding:2.5rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}</style></head>
+ <body class="h-full">
+  <div id="app" class="w-full h-full overflow-auto" style="background-color: #f5e6d3;"><!-- Header with red background -->
+   <header class="pt-10 pb-12 text-center animate-in" style="background: linear-gradient(135deg, #A82C2C 0%, #D63A3A 100%); clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);">
+    <div class="mx-auto w-24 h-24 rounded-full flex items-center justify-center mb-4 shadow-lg overflow-hidden" style="background-color: #fff8ef;"><img src="./29946b08-e6ad-4e44-a6a2-a0db9c7e2e2d.jpg" alt="Pizzaria do Rapha Logo" class="w-full h-full object-cover" loading="lazy">
+    </div>
+    <h1 id="el-name" class="text-4xl md:text-5xl font-black tracking-tight" style="font-family: &#39;Playfair Display&#39;, serif; color: #ffffff;">Pizzaria do Rapha</h1>
+    <p id="el-subtitle" class="mt-2 text-lg font-light tracking-wide" style="font-family: &#39;Lato&#39;, sans-serif; color: #f5e6d3;">Pizza a lenha • Tradição em Búzios</p>
+   </header>
+   <main class="max-w-4xl mx-auto px-5 pb-16"><!-- Description Card -->
+    <section class="rounded-3xl p-8 md:p-10 shadow-md animate-in animate-delay-1" style="background-color: #fff8ef;">
+     <p id="el-desc1" class="text-lg md:text-xl leading-relaxed text-center" style="font-family: Lato, sans-serif; color: rgb(59, 36, 23); font-size: 18.4px;">Na <strong style="color:#A82C2C">Pizzaria do Rapha</strong>, cada pizza é feita no forno a lenha, garantindo sabor autêntico e qualidade em cada pedaço. Ingredientes selecionados, massa artesanal e aquele sabor que só uma pizzaria tradicional pode oferecer.</p>
+     <p class="text-center text-2xl mt-4" style="color: #3b2417;">🍕 Peça agora e viva essa experiência!</p>
+    </section><!-- Gallery -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-8">
+     <div class="pizza-card rounded-2xl h-52 shadow-md animate-in animate-delay-2 overflow-hidden relative group"><img src="./Whats-App-Image-2026-04-27-at-09-52-34.jpg" alt="Forno a Lenha" class="w-full h-full object-cover" loading="lazy">
+      <div class="absolute inset-0 bg-black/30 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"><span class="text-6xl mb-2">🔥</span> <span class="text-white font-bold text-lg" style="font-family: &#39;Lato&#39;, sans-serif;">Forno a Lenha</span>
+      </div>
+     </div>
+     <div class="pizza-card rounded-2xl h-52 shadow-md animate-in animate-delay-3 overflow-hidden relative group"><img src="./pizza.jpg" alt="Pizza Margherita" class="w-full h-full object-cover" loading="lazy">
+      <div class="absolute inset-0 bg-black/30 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"><span class="text-6xl mb-2">🍕</span> <span class="text-white font-bold text-lg" style="font-family: &#39;Lato&#39;, sans-serif;">Pizza Margherita</span>
+      </div>
+     </div>
+     <div class="pizza-card rounded-2xl h-52 shadow-md animate-in animate-delay-4 overflow-hidden relative group"><img src="./calzone.jpg" alt="Calzone" class="w-full h-full object-cover" loading="lazy">
+      <div class="absolute inset-0 bg-black/30 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"><span class="text-6xl mb-2">🥟</span> <span class="text-white font-bold text-lg" style="font-family: &#39;Lato&#39;, sans-serif;">Calzone</span>
+      </div>
+     </div>
+    </section><!-- Buttons -->
+    <div class="flex flex-wrap justify-center gap-4 mt-10"><a id="el-cta" href="https://wa.me/5522996031254" target="_blank" rel="noopener noreferrer" class="btn-pulse inline-flex items-center gap-2 px-8 py-4 rounded-full text-white font-bold text-lg shadow-lg transition-transform hover:scale-105" style="background-color: #25D366; font-family: &#39;Lato&#39;, sans-serif;"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-circle" style="width:20px;height:20px;" class="lucide lucide-message-circle"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"></path></svg> Pedir pelo WhatsApp</a> <button onclick="document.getElementById(&#39;about-section&#39;).style.display=&#39;block&#39;; document.getElementById(&#39;about-section&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="inline-flex items-center gap-2 px-8 py-4 rounded-full text-white font-bold text-lg shadow-lg transition-transform hover:scale-105" style="background-color: #3b2417; font-family: &#39;Lato&#39;, sans-serif; border: none; cursor: pointer;"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="info" style="width:20px;height:20px;" class="lucide lucide-info"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg> Sobre Nós </button> <a href="https://www.instagram.com/pizzariadoraphabuzios?igsh=azc3N2ZjYTEzeDdx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-4 rounded-full text-white font-bold text-lg shadow-lg transition-transform hover:scale-105" style="background-color: #8b2f1f; font-family: &#39;Lato&#39;, sans-serif;"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="instagram" style="width:20px;height:20px;" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg> Instagram </a>
+    </div><!-- About Section -->
+    <section id="about-section" class="rounded-3xl p-8 md:p-10 shadow-md mt-8" style="background-color: #fff8ef; display: none;">
+     <div class="flex justify-end mb-4">
+      <button onclick="document.getElementById(&#39;about-section&#39;).style.display=&#39;none&#39;; window.scrollTo({top: 0, behavior:&#39;smooth&#39;})" class="inline-flex items-center justify-center w-10 h-10 rounded-full transition-transform hover:scale-110" style="background-color: #A82C2C; color: white; border: none; cursor: pointer;"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" style="width:20px;height:20px;" class="lucide lucide-x"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg> </button>
+     </div>
+     <div class="max-w-3xl mx-auto text-center space-y-4" style="font-family: &#39;Lato&#39;, sans-serif; color: #3b2417; line-height: 1.8;">
+      <p class="text-lg"><strong>A Pizzaria do Rapha</strong> carrega uma história de tradição, sabor e paixão que atravessa gerações.<br>
+        Com mais de 20 anos de história em Búzios, a pizzaria se tornou referência para quem busca uma verdadeira pizza artesanal feita no forno a lenha.</p>
+      <p class="text-lg">Rapha cresceu dentro desse ambiente, acompanhando de perto cada etapa do processo — da escolha dos ingredientes ao preparo da massa e o cuidado no forno. Foi ali que nasceu sua paixão pela pizzaria.</p>
+      <p class="text-lg">Há 8 anos à frente do negócio, Rapha assumiu a missão de dar continuidade a essa tradição, mantendo a essência que conquistou tantos clientes, mas também trazendo seu olhar moderno e dedicação em cada detalhe.</p>
+      <p class="text-lg">Hoje, a Pizzaria do Rapha é mais do que um lugar para comer pizza.<br>
+        É um espaço de encontros, momentos em família e experiências que ficam na memória.</p>
+      <p class="text-lg">Cada pizza é preparada com ingredientes selecionados, massa artesanal e o sabor único que só o forno a lenha pode oferecer.</p>
+      <p class="text-lg font-bold" style="color: #A82C2C;">🍕 Aqui, tradição e qualidade se encontram em cada pedaço</p>
+     </div>
+    </section><!-- Hours Section -->
+    <section class="rounded-3xl p-8 md:p-10 shadow-md mt-8" style="background-color: #fff8ef;">
+     <div class="text-center">
+      <h2 class="text-2xl md:text-3xl font-bold mb-4" style="font-family: &#39;Playfair Display&#39;, serif; color: #A82C2C;">⏰ Horário de Funcionamento</h2>
+      <p id="el-hours" class="text-lg font-semibold" style="font-family: &#39;Lato&#39;, sans-serif; color: #3b2417;">Sexta a Domingo • 18:00 - 23:30</p>
+     </div>
+    </section>
+    <section class="mt-10 rounded-3xl overflow-hidden shadow-md"><iframe src="./maps.html" class="w-full h-64 md:h-80 border-0" loading="lazy"></iframe>
+    </section>
+    <div class="text-center mt-4">
+     <p class="font-bold mb-2" style="color: #3b2417; font-family: &#39;Lato&#39;, sans-serif;">📍 Avenida Jose Bento Ribeiro Dantas, 1780 - Alto de Búzios, Armação dos Buzios - RJ</p><a href="https://maps.google.com/?q=Avenida+Jose+Bento+Ribeiro+Dantas,+1780,+Alto+de+B%C3%BAzios,+Arma%C3%A7%C3%A3o+dos+Buzios,+RJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-bold hover:underline" style="color: #A82C2C; font-family: &#39;Lato&#39;, sans-serif;"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" style="width:16px;height:16px;" class="lucide lucide-map-pin"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg> Abrir no Google Maps </a>
+    </div><!-- Footer -->
+    <footer id="el-footer" class="text-center mt-12 text-sm" style="color: rgb(59, 36, 23); font-family: Lato, sans-serif; font-size: 13.6px;">📍 Búzios - RJ • 🍕 Pizza a lenha com sabor de verdade</footer>
+   </main>
+  </div>
+  <script>
+    lucide.createIcons();
+
+    const defaultConfig = {
+      pizzaria_name: "Pizzaria do Rapha",
+      subtitle: "Pizza a lenha • Tradição em Búzios",
+      description_1: "Na Pizzaria do Rapha, cada pizza é feita no forno a lenha, garantindo sabor autêntico e qualidade em cada pedaço. Ingredientes selecionados, massa artesanal e aquele sabor que só uma pizzaria tradicional pode oferecer.",
+      cta_text: "Pedir pelo WhatsApp",
+      hours_text: "Sexta a Domingo • 18:00 - 23:30",
+      footer_text: "📍 Búzios - RJ • 🍕 Pizza a lenha com sabor de verdade",
+      background_color: "#f5e6d3",
+      surface_color: "#fff8ef",
+      text_color: "#3b2417",
+      primary_action_color: "#A82C2C",
+      secondary_action_color: "#25D366",
+      font_family: "Playfair Display",
+      font_size: 16
+    };
+
+    function applyConfig(config) {
+      const c = { ...defaultConfig, ...config };
+
+      document.getElementById('el-name').textContent = c.pizzaria_name;
+      document.getElementById('el-subtitle').textContent = c.subtitle;
+      document.getElementById('el-desc1').innerHTML = c.description_1.replace(c.pizzaria_name, `<strong style="color:${c.primary_action_color}">${c.pizzaria_name}</strong>`);
+      document.getElementById('el-cta').lastChild.textContent = ' ' + c.cta_text;
+      document.getElementById('el-hours').textContent = c.hours_text;
+      document.getElementById('el-footer').textContent = c.footer_text;
+
+      // Colors
+      document.getElementById('app').style.backgroundColor = c.background_color;
+      document.querySelector('section').style.backgroundColor = c.surface_color;
+      document.getElementById('el-desc1').style.color = c.text_color;
+      document.getElementById('el-footer').style.color = c.text_color;
+
+      // Fonts
+      const fontStack = `${c.font_family}, serif`;
+      document.getElementById('el-name').style.fontFamily = fontStack;
+      const baseSize = c.font_size;
+      document.getElementById('el-desc1').style.fontSize = `${baseSize * 1.15}px`;
+      document.getElementById('el-footer').style.fontSize = `${baseSize * 0.85}px`;
+    }
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => applyConfig(config),
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
+          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ["pizzaria_name", config.pizzaria_name || defaultConfig.pizzaria_name],
+        ["subtitle", config.subtitle || defaultConfig.subtitle],
+        ["description_1", config.description_1 || defaultConfig.description_1],
+        ["cta_text", config.cta_text || defaultConfig.cta_text],
+        ["hours_text", config.hours_text || defaultConfig.hours_text],
+        ["footer_text", config.footer_text || defaultConfig.footer_text]
+      ])
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9fa13da923cf99ea',t:'MTc3ODUwMzEwOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; visibility: hidden;" src="./saved_resource.html"></iframe>
+</body></html>
